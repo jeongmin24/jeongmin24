@@ -56,10 +56,11 @@ Spring Boot 기반 API 개발과 작업 상태 규칙·데이터 설계를 구�
 
 | 프로젝트 | 한 줄 소개 | 기술 |
 | --- | --- | --- |
-| [**NoRush**](https://github.com/jeongmin24/NoRush-Be) | 덜 붐비는 경로를 안내하는 길찾기 서비스 | Java, Spring Boot |
-| [**PickPay**](https://github.com/jeongmin24/Pick-Pay) | 모바일 카페 주문·결제 서비스 | Kotlin, Spring Boot |
-| [**Gordi**](https://github.com/jeongmin24/GORDI) | 실시간 패션 의사결정 서비스 | Java, Spring Boot |
-| [**On:마음**](https://github.com/jeongmin24/On-Maum) | 독거노인 이상 징후 감지 서비스 | Java, Spring Boot, Python |
+| [**NoRush**](https://github.com/jeongmin24/NoRush-Be) | 시간대·노선별 혼잡도 예측을 반영해 출퇴근길 덜 붐비는 대중교통 경로를 안내하는 서비스 | Java, Spring Boot, MongoDB |
+| [**PickPay**](https://github.com/jeongmin24/Pick-Pay) | 리뷰 사진을 통해 메뉴를 담고 참여자들이 장바구니와 결제 상태를 공유하는 모바일 카페 주문 서비스 | Kotlin, Spring Boot, Firebase |
+| [**Gordi**](https://github.com/jeongmin24/GORDI) | AI 의상 추천과 가상 피팅 결과를 친구들과 실시간으로 비교하는 패션 의사결정 서비스 | Java, Spring Boot, MySQL, Redis |
+| [**On:마음**](https://github.com/jeongmin24/On-Maum) | 가전 전력 사용 패턴으로 독거 어르신의 이상 징후를 감지하고 담당자와 대상자에게 알리는 서비스 | Java, Spring Boot, Kafka, Spark |
+| [**DevLink**](https://github.com/SSAFY-URAYAHA/DevLink_server) | 팀원의 AI 코딩 에이전트가 작업을 요청하고 진행 중에 질문·답변을 주고받는 협업 서비스 | Java, Spring Boot, PostgreSQL |
 
 <br />
 
